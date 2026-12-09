@@ -3,7 +3,7 @@
    Borders and divider lines: 2px, --border. Focus outline: 3px, --ink. The hover lift is an effect, not spacing. */
 :root {
   --bg:#F6F9FB; --paper:#FFFFFF; --ink:#1B2833; --ink-2:#535A60;
-  --accent:#6C93B4; --accent-tile:#B6C9DA; --accent-light:#D3DFE9; --badge:#EDF2F6; --border:#244266;
+  --accent:#6C93B4; --accent-tile:#B6C9DA; --accent-light:#D3DFE9; --badge:#EDF2F6; --border:#244266; --accent-dark:#4F769C;
   --s-half:4px; --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:40px; --s6:48px; --s8:64px; --s10:80px;
   --mono:"Space Mono", ui-monospace, monospace;
   --sans:"Plus Jakarta Sans", system-ui, sans-serif;
@@ -40,7 +40,8 @@ ul, ol { padding:0; list-style:none; }
 .menu a, .social a { text-decoration:none; }
 .menu a[aria-current] { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:4px; }
 .side .menu a, .side .social a { display:inline-flex; align-items:center; gap:var(--s1); }
-.side .menu a::after, .side .social a::after { content:""; width:8px; height:8px; border-radius:50%; background:var(--accent); opacity:0; }
+.side .menu a:focus-visible, .side .social a:focus-visible { outline-width:2px; outline-offset:2px; }
+.side .menu a::after, .side .social a::after { content:""; width:8px; height:8px; border-radius:50%; background:var(--accent-dark); opacity:0; }
 .side .menu a:hover::after, .side .social a:hover::after { opacity:1; }
 .bar .menu a:hover, .footer-social a:hover { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:4px; }
 .side .menu, .side .social { display:flex; flex-direction:column; }
