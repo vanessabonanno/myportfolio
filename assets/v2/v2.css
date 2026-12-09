@@ -277,7 +277,7 @@ h2.sec.ruled { padding-bottom:var(--s3); border-bottom:2px solid var(--border); 
   .resume-inner { gap:var(--s6); }
   .rtop { flex-direction:column; gap:var(--s2); }
   .rtop .title { font-size:22px; }
-  .rtop .lead { font-size:18px; }
+  .rtop .lead { font-size:16px; }
   .rtop .btns { gap:var(--s1); }
   .entries { gap:var(--s5); }
   .entry { display:flex; flex-direction:column; }
