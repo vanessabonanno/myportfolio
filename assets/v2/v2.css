@@ -39,8 +39,10 @@ ul, ol { padding:0; list-style:none; }
 .side nav { display:flex; flex-direction:column; gap:20px; font:14px/24px var(--mono); }
 .menu a, .social a { text-decoration:none; }
 .menu a[aria-current] { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:4px; }
-.menu a:hover, .social a:hover { text-decoration:underline; text-underline-offset:4px; }
-.ext i { font-style:normal; }
+.side .menu a, .side .social a { display:inline-flex; align-items:center; gap:var(--s1); }
+.side .menu a::after, .side .social a::after { content:""; width:8px; height:8px; border-radius:50%; background:var(--accent); opacity:0; }
+.side .menu a:hover::after, .side .social a:hover::after { opacity:1; }
+.bar .menu a:hover, .footer-social a:hover { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:4px; }
 .side .menu, .side .social { display:flex; flex-direction:column; }
 
 /* top bar (tablet + mobile) */
