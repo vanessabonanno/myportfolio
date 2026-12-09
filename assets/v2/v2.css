@@ -68,6 +68,7 @@ figcaption { font-size:14px; line-height:1.5; color:var(--ink-2); margin-top:var
 /* ---------- home ---------- */
 .home { display:flex; flex-direction:column; gap:56px; padding-top:12px; }
 .headline { font:400 32px/40px var(--mono); max-width:883px; }
+.headline .br-m { display:none; }
 .grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); grid-auto-rows:1fr; gap:var(--s4); }
 .grid > li { display:flex; }
 .card { flex:1; display:flex; flex-direction:column; text-decoration:none; background:var(--paper); border:2px solid var(--border); transition:transform .15s ease, box-shadow .15s ease; }
@@ -189,8 +190,9 @@ h1.big, h1.title { font:700 40px/1.2 var(--mono); letter-spacing:-.01em; overflo
   .main, .main.project { padding:var(--s3) var(--s2) 0; }
   .home { gap:var(--s3); }
   .footer-social { padding:var(--s4) var(--s2) 36px; }
-  .headline { font-size:20px; line-height:24px; }
-  .headline br { display:none; }
+  .headline { font-size:22px; line-height:30px; }
+  .headline .br-d { display:none; }
+  .headline .br-m { display:inline; }
   .grid { grid-template-columns:1fr; gap:var(--s3); }
   .about { gap:var(--s5); }
   .about-top { grid-template-columns:minmax(0,1fr) 120px; grid-template-areas:"h1 photo" "lead photo" "paras paras"; gap:var(--s1); }
