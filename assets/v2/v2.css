@@ -170,7 +170,7 @@ h1.big, h1.title { font:700 40px/1.2 var(--mono); letter-spacing:-.01em; overflo
 @media (max-width:767px) {
   :root { --bar-h:84px; }
   .bar, .backrow { padding:0 var(--s2); }
-  .main, .main.project { padding:var(--s1) var(--s2) 0; }
+  .main, .main.project { padding:var(--s3) var(--s2) 0; }
   .home { gap:var(--s3); }
   .footer-social { padding:var(--s4) var(--s2) 36px; }
   .headline { font-size:20px; line-height:24px; }
