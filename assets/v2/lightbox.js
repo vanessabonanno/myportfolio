@@ -1,4 +1,10 @@
 (function () {
+  if (window.matchMedia('(max-width:767px)').matches) {
+    document.querySelectorAll('button.zoom').forEach(function (btn) {
+      btn.replaceWith.apply(btn, Array.prototype.slice.call(btn.childNodes));
+    });
+    return;
+  }
   var dlg = document.getElementById('lightbox');
   if (!dlg || typeof dlg.showModal !== 'function') return;
   var img = document.getElementById('lightbox-img');
