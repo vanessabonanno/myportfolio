@@ -65,7 +65,7 @@ figcaption { font-size:14px; line-height:1.5; color:var(--ink-2); margin-top:var
 
 /* ---------- home ---------- */
 .home { display:flex; flex-direction:column; gap:var(--s4); }
-.headline { font:400 32px/40px var(--mono); max-width:704px; }
+.headline { font:400 32px/40px var(--mono); max-width:883px; }
 .grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); grid-auto-rows:1fr; gap:var(--s4); }
 .grid > li { display:flex; }
 .card { flex:1; display:flex; flex-direction:column; text-decoration:none; background:var(--paper); border:2px solid var(--border); transition:transform .15s ease, box-shadow .15s ease; }
@@ -73,7 +73,7 @@ figcaption { font-size:14px; line-height:1.5; color:var(--ink-2); margin-top:var
 .card:focus-visible { transform:none; box-shadow:none; }
 .tile { aspect-ratio:1440/1050; background:var(--accent-tile); border-bottom:2px solid var(--border); }
 .tile img { width:100%; height:100%; object-fit:cover; }
-.card-body { flex:1; padding:var(--s2) var(--s3) var(--s3); display:flex; flex-direction:column; gap:var(--s1); }
+.card-body { flex:1; padding:var(--s2); display:flex; flex-direction:column; gap:var(--s1); }
 .card h2 { font:700 20px/24px var(--mono); }
 .card p { font-size:14px; line-height:1.5; color:var(--ink-2); }
 
@@ -145,7 +145,7 @@ h1.big, h1.title { font:700 40px/1.2 var(--mono); letter-spacing:-.01em; overflo
 @media (max-width:1023px) {
   .page { grid-template-columns:minmax(0,1fr); }
   .side { display:none; }
-  .topbar { display:block; position:sticky; top:0; z-index:10; background:var(--bg); }
+  .topbar { display:block; position:sticky; top:0; z-index:10; background:var(--bg); border-bottom:2px solid var(--border); }
   .bar { height:var(--bar-h); padding:0 var(--s4); display:flex; align-items:center; justify-content:space-between; gap:var(--s2); }
   .bar .menu { display:flex; gap:var(--s2); font:14px/24px var(--mono); }
   .bar .menu a { display:inline-flex; align-items:center; min-height:44px; }
@@ -174,6 +174,7 @@ h1.big, h1.title { font:700 40px/1.2 var(--mono); letter-spacing:-.01em; overflo
   .home { gap:var(--s3); }
   .footer-social { padding:var(--s4) var(--s2) 36px; }
   .headline { font-size:20px; line-height:24px; }
+  .headline br { display:none; }
   .grid { grid-template-columns:1fr; gap:var(--s3); }
   .about { gap:var(--s5); }
   .about-top { grid-template-columns:1fr; gap:var(--s3); }
