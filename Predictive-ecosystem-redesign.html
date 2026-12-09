@@ -8,36 +8,36 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
-<link rel="stylesheet" href="assets/v2/v2.css?v=20261209g">
+<link rel="stylesheet" href="assets/v2/v2.css?v=20261209zf">
 </head>
 <body class="is-project">
 <a class="skip" href="#content">Skip to content</a>
 <header class="topbar">
   <div class="bar">
-    <a class="logo" href="index.html" aria-label="Vanessa Bonanno, portfolio home">vb<i aria-hidden="true"></i></a>
-    <nav aria-label="Main menu"><ul class="menu"><li><a href="index.html" aria-current="true">Portfolio</a></li><li><a href="about.html">About</a></li><li><a href="assets/pdf/CV_2026_Vanessa_Bonanno.pdf">Resume</a></li></ul></nav>
+    <a class="logo" href="index.html" aria-label="Vanessa Bonanno, portfolio home"><img src="assets/v2/img/logo-sun.svg" alt="" width="120" height="110" decoding="async"></a>
+    <nav aria-label="Main menu"><ul class="menu"><li><a href="index.html" aria-current="true">Portfolio</a></li><li><a href="about.html">About</a></li><li><a href="resume.html">Resume</a></li></ul></nav>
   </div>
-  <div class="backrow"><a class="back" href="index.html">← All projects</a></div>
 </header>
+  <nav class="backrow" aria-label="Back"><a class="back" href="index.html"><span aria-hidden="true">←</span> All projects</a></nav>
 <div class="page">
   <aside class="side">
-    <a class="logo" href="index.html" aria-label="Vanessa Bonanno, portfolio home">vb<i aria-hidden="true"></i></a>
+    <a class="logo" href="index.html" aria-label="Vanessa Bonanno, portfolio home"><img src="assets/v2/img/logo-sun.svg" alt="" width="120" height="110" decoding="async"></a>
     <p class="who"><b>Vanessa Bonanno</b><span>UX/UI designer &amp; accessibility specialist</span></p>
     <nav aria-label="Main">
-      <ul class="menu"><li><a href="index.html" aria-current="true">Portfolio</a></li><li><a href="about.html">About</a></li><li><a href="assets/pdf/CV_2026_Vanessa_Bonanno.pdf">Resume</a></li></ul>
-      <ul class="social"><li><a href="https://www.linkedin.com/in/vanessa-bonanno-2a1516158/">LinkedIn</a></li><li><a href="https://github.com/vanessabonanno/Projects">GitHub</a></li><li><a href="https://www.instagram.com/vein_brudal/">Instagram</a></li></ul>
+      <ul class="menu"><li><a href="index.html" aria-current="true">Portfolio</a></li><li><a href="about.html">About</a></li><li><a href="resume.html">Resume</a></li></ul>
+      <ul class="social"><li><a class="ext" href="https://www.linkedin.com/in/vanessa-bonanno-2a1516158/" target="_blank" rel="noopener">LinkedIn<span class="sr-only">(opens in a new tab)</span></a></li><li><a class="ext" href="https://github.com/vanessabonanno/Projects" target="_blank" rel="noopener">GitHub<span class="sr-only">(opens in a new tab)</span></a></li><li><a class="ext" href="https://www.instagram.com/vein_brudal/" target="_blank" rel="noopener">Instagram<span class="sr-only">(opens in a new tab)</span></a></li></ul>
     </nav>
   </aside>
   <main id="content" class="main project" tabindex="-1">
     <div class="project-inner">
       <header class="header">
         <div class="title-block">
-          <a class="back" href="index.html">← All projects</a>
+          <a class="back" href="index.html"><span aria-hidden="true">←</span> All projects</a>
           <div class="title"><h1 class="title">Predictive maintenance ecosystem redesign</h1>
           <p class="lead">A complex, outdated diagnostic platform for a maritime network, redesigned so operators spot what's wrong at a glance.</p>
           <p class="kicker">Jul–Nov 2025 · UX research · Interface redesign</p></div>
         </div>
-        <figure class="hero"><img class="shot" src="assets/v2/img/pred-hero-new.webp" alt="Redesigned home page: map of ports and their errors." width="2080" height="1044" decoding="async" fetchpriority="high"></figure>
+        <figure class="hero"><button type="button" class="zoom" aria-label="Enlarge image: Redesigned home page: map of ports and their errors."><img class="shot" src="assets/v2/img/pred-hero-new.webp" alt="Redesigned home page: map of ports and their errors." width="2080" height="1044" decoding="async" fetchpriority="high"></button></figure>
         <div class="facts-outcome">
           <dl class="facts"><div><dt>Role</dt><dd>UX/UI designer, accessibility</dd></div><div><dt>Team</dt><dd>PM + developers</dd></div><div><dt>Timeline</dt><dd>5 months</dd></div><div><dt>Client</dt><dd>Industrial diagnostics group (NDA)</dd></div></dl>
           <p class="outcome">Prototype reviewed with the client. 4 change requests integrated before development started.</p>
@@ -46,51 +46,56 @@
       <section class="section" aria-labelledby="s1"><h2 class="sec" id="s1">The challenge</h2>
         <p class="prose">The platform tracks cargo, containers and rudders across ports worldwide. Powerful, but complex and outdated. My job: map what existed and design a clearer, scalable to-be.</p>
       </section>
-      <section class="section" aria-labelledby="s2"><h2 class="sec" id="s2">What I did</h2>
+      <section class="section ruled" aria-labelledby="s2"><h2 class="sec" id="s2">What I did</h2>
         <ol class="columns"><li><b>01 · Map it</b><span>Every flow captured and annotated into a functional map of the legacy product.</span></li><li><b>02 · Understand people</b><span>Personas by role and context, plus an expert review of navigation, hierarchy and cognitive load.</span></li><li><b>03 · Redesign</b><span>Wireflow, wireframes, a custom UI kit on Angular Material and a hi-fi prototype, customisable by role.</span></li></ol>
-        <figure class="figure"><img class="shot" src="assets/v2/img/pred-process.webp" alt="Persona card and user journey map." width="1182" height="609" loading="lazy" decoding="async"><figcaption>Persona and user journey, mapped in FigJam.</figcaption></figure>
+        <figure class="figure"><button type="button" class="zoom" aria-label="Enlarge image: Persona card and user journey map."><img class="shot" src="assets/v2/img/pred-process.webp?v=2" alt="Persona card and user journey map." width="1150" height="577" loading="lazy" decoding="async"></button><figcaption>Persona and user journey, mapped in FigJam.</figcaption></figure>
       </section>
       <section class="section" aria-labelledby="s3"><h2 class="sec" id="s3">Key design decisions</h2>
         <div class="decisions">
           <article class="decision">
-            <div class="media"><img class="shot" src="assets/v2/img/pred-alerts.webp" alt="Port systems overview with alert icons only on errors." width="1600" height="800" loading="lazy" decoding="async"></div>
+            <div class="media"><button type="button" class="zoom" aria-label="Enlarge image: Port systems overview with alert icons only on errors."><img class="shot" src="assets/v2/img/pred-alerts.webp" alt="Port systems overview with alert icons only on errors." width="1600" height="800" loading="lazy" decoding="async"></button></div>
             <div class="text"><span class="tag">UX</span><h3>Only errors shout.</h3><p>Visual alerts appear only for errors, so critical issues jump out instead of drowning in noise.</p></div>
           </article>
           <article class="decision">
-            <div class="media"><img class="shot" src="assets/v2/img/pred-map-list.webp" alt="World map of ports next to the same ports as a list." width="1600" height="800" loading="lazy" decoding="async"></div>
+            <div class="media"><button type="button" class="zoom" aria-label="Enlarge image: World map of ports next to the same ports as a list."><img class="shot" src="assets/v2/img/pred-map-list.webp" alt="World map of ports next to the same ports as a list." width="1600" height="800" loading="lazy" decoding="async"></button></div>
             <div class="text"><span class="tag">A11Y</span><h3>A map you don't need to see.</h3><p>Every port is an icon-button with a text alternative for its name and status. A list view gives keyboard and screen-reader users the same information.</p></div>
           </article>
           <article class="decision">
-            <div class="media"><img class="shot" src="assets/v2/img/pred-overlay.webp" alt="Overlay with the Shanghai port's key data." width="1600" height="800" loading="lazy" decoding="async"></div>
+            <div class="media"><button type="button" class="zoom" aria-label="Enlarge image: Overlay with the Shanghai port's key data."><img class="shot" src="assets/v2/img/pred-overlay.webp" alt="Overlay with the Shanghai port's key data." width="1600" height="800" loading="lazy" decoding="async"></button></div>
             <div class="text"><span class="tag">Interaction</span><h3>One click, the full story.</h3><p>Selecting a port opens an overlay with its key data, any errors, and a direct link to its page.</p></div>
           </article>
           <article class="decision">
-            <div class="media"><img class="shot" src="assets/v2/img/pred-deck.webp" alt="Cargo deck filtered by component, with a legend button." width="1600" height="800" loading="lazy" decoding="async"></div>
+            <div class="media"><button type="button" class="zoom" aria-label="Enlarge image: Cargo deck filtered by component, with a legend button."><img class="shot" src="assets/v2/img/pred-deck.webp" alt="Cargo deck filtered by component, with a legend button." width="1600" height="800" loading="lazy" decoding="async"></button></div>
             <div class="text"><span class="tag">UX</span><h3>Built for experts and first-timers.</h3><p>Component filters let experts drill down. A legend guides newcomers.</p></div>
           </article>
           <article class="decision">
-            <div class="media"><img class="shot" src="assets/v2/img/pred-system.webp" alt="Propeller system page with a Report a bug button." width="1600" height="800" loading="lazy" decoding="async"></div>
+            <div class="media"><button type="button" class="zoom" aria-label="Enlarge image: Propeller system page with a Report a bug button."><img class="shot" src="assets/v2/img/pred-system.webp" alt="Propeller system page with a Report a bug button." width="1600" height="800" loading="lazy" decoding="async"></button></div>
             <div class="text"><span class="tag">Interaction</span><h3>Report a bug without leaving the page.</h3><p>Reporting an issue and reaching support live in one tool, next to the system's health info.</p></div>
           </article>
         </div>
-        <p class="callout"><span class="tag">A11Y</span><span>Contrast checked: text and UI components meet WCAG 1.4.3 and 1.4.11.</span></p>
       </section>
       <section class="section" aria-labelledby="s4"><h2 class="sec" id="s4">Quick tour</h2>
         <figure class="video">
           <video controls preload="none" playsinline width="1218" height="812" poster="assets/v2/img/pred-video-poster.webp">
             <source src="assets/videos/predictive-tour.mp4" type="video/mp4">
+            <track kind="captions" src="assets/videos/predictive-tour.vtt" srclang="en" label="English (no audio)">
             <p>Your browser can't play this video. <a href="assets/videos/predictive-tour.mp4">Download it (MP4)</a>.</p>
           </video>
-          <figcaption>Navigation and interactions, 2 min. Plays only when you press play.</figcaption>
+          <figcaption>Video showing navigation and interactions in the portal, 2 min.</figcaption>
         </figure>
       </section>
       <section class="section" aria-labelledby="s5"><h2 class="sec" id="s5">How I'd measure success</h2>
         <p class="prose">Post-launch testing wasn't in the budget. I'd track how fast operators spot an error, and a SUS score from super users.</p>
       </section>
-      <nav class="pager" aria-label="Projects"><a class="btn" href="index.html">← All projects</a><a class="btn primary" href="Dealer-portal.html">Next: B2B ecosystem upgrade →</a></nav>
+      <nav class="pager" aria-label="Projects"><a class="btn" href="index.html"><span aria-hidden="true">←</span> All projects</a><a class="btn primary" href="Dealer-portal.html">Next: B2B ecosystem upgrade <span aria-hidden="true">→</span></a></nav>
     </div>
   </main>
 </div>
-<footer class="footer-social"><div><ul><li><a href="https://www.linkedin.com/in/vanessa-bonanno-2a1516158/">LinkedIn</a></li><li><a href="https://github.com/vanessabonanno/Projects">GitHub</a></li><li><a href="https://www.instagram.com/vein_brudal/">Instagram</a></li></ul></div></footer>
+<footer class="footer-social"><div><ul><li><a class="ext" href="https://www.linkedin.com/in/vanessa-bonanno-2a1516158/" target="_blank" rel="noopener">LinkedIn<span class="sr-only">(opens in a new tab)</span></a></li><li><a class="ext" href="https://github.com/vanessabonanno/Projects" target="_blank" rel="noopener">GitHub<span class="sr-only">(opens in a new tab)</span></a></li><li><a class="ext" href="https://www.instagram.com/vein_brudal/" target="_blank" rel="noopener">Instagram<span class="sr-only">(opens in a new tab)</span></a></li></ul></div></footer>
+<dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+  <div class="lightbox-bar"><p class="lightbox-title" id="lightbox-title"></p><button type="button" class="lightbox-close" aria-label="Close"><span aria-hidden="true">&times;</span></button></div>
+  <img id="lightbox-img" alt="">
+</dialog>
+<script src="assets/v2/lightbox.js?v=20261209j" defer></script>
 </body>
 </html>
