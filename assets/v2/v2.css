@@ -249,7 +249,7 @@ body:has(dialog[open]) { overflow:hidden; }
 .elinks a:hover, .bul a:hover { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:4px; }
 .rsec { display:flex; flex-direction:column; gap:var(--s3); }
 h2.sec.ruled { padding-bottom:var(--s3); border-bottom:2px solid var(--border); }
-.entries { display:flex; flex-direction:column; gap:var(--s6); }
+.entries { display:flex; flex-direction:column; gap:var(--s8); }
 .entry { display:grid; grid-template-columns:200px minmax(0,1fr); column-gap:var(--s4); grid-template-rows:auto; }
 .ebody, .eh, .meta { display:contents; }
 .entry > .ebody > *, .eh > *, .meta > * { min-width:0; grid-column:2; }
@@ -279,7 +279,7 @@ h2.sec.ruled { padding-bottom:var(--s3); border-bottom:2px solid var(--border); 
   .rtop .title { font-size:22px; }
   .rtop .lead { font-size:16px; }
   .rtop .btns { gap:var(--s1); }
-  .entries { gap:var(--s5); }
+  .entries { gap:56px; }
   .entry { display:flex; flex-direction:column; }
   .meta { display:block; margin-top:var(--s-half); color:var(--ink-2); }
   .dates { font:inherit; }
